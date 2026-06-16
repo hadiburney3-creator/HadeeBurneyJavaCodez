@@ -1,0 +1,39 @@
+import java.util.Scanner;
+
+public class partc {
+    
+    public static String inttoString(int number) {
+        if (number == 0) {
+            return "0"; 
+        }
+
+        String result = "";
+
+        while (number > 0) {
+            int remainder = number % 2;
+
+            if (remainder == 0) {
+                result = "0" + result; // Store actual binary 0
+            } else {
+                result = "1" + result; // Store actual binary 1
+            }
+
+            number = number / 2;
+        }
+
+        return result;
+    }
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = input.nextInt();
+
+        String output = inttoString(num);
+
+        System.out.println("Binary digit representation = " + output);
+        
+        input.close();
+    }
+}
