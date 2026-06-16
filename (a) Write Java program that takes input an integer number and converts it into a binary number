@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+public class NumberToBinary {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter an integer number: ");
+        int number = sc.nextInt();
+
+        String binaryString = Integer.toBinaryString(number);
+
+        System.out.println("The binary representation of " + number + " is: " + binaryString);
+
+        sc.close();
+    }
+}
